@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>EventTalk: walkie-talkie app for event teams</title>
-<meta name="description" content="Turn your crew's Android phones into walkie-talkies. Works over a phone hotspot with no internet. Free, no accounts.">
+<meta name="description" content="Turn your crew's phones into walkie-talkies. Android works over a phone hotspot with no internet; iPhones join in the browser. Free, no accounts.">
 <meta name="theme-color" content="#34D17A">
 <meta property="og:type" content="website">
 <meta property="og:title" content="EventTalk: walkie-talkie app for event teams">
@@ -38,13 +38,13 @@
   <div class="hero wrap">
     <div class="pitch">
       <h1>Hold to talk. The whole crew hears&nbsp;you.</h1>
-      <p class="lead">EventTalk turns your team's Android phones into walkie-talkies. One phone makes the network, so it works where there is no signal and no internet.</p>
+      <p class="lead">EventTalk turns your team's phones into walkie-talkies. One Android phone makes the network, so it works where there is no signal and no internet. iPhones can join online.</p>
       <a class="download" href="https://github.com/sms32/eventtalk/releases/latest/download/EventTalk.apk" data-download>
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 20h16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
         Download for Android
       </a>
-      <p class="facts">Free. Version 0.2.1, 68 MB, Android 10 or newer.</p>
-      <p class="notandroid" hidden>EventTalk only runs on Android. Open this page on an Android phone to install it.</p>
+      <p class="facts">Free. Version 0.2.2, 68 MB, Android 10 or newer. <a href="j/">On an iPhone? Join in Safari</a></p>
+      <p class="notandroid" hidden>The app is for Android. On an iPhone, <a href="j/">join an event in Safari</a>; there is nothing to install.</p>
     </div>
 
     <div class="stage">
@@ -82,7 +82,7 @@
       <article>
         <svg viewBox="0 0 200 90" aria-hidden="true"><path class="link dash" d="M26 45C60 2 140 2 174 45"/><circle class="router" cx="100" cy="13" r="8"/><g class="dev host"><rect x="18" y="45" width="16" height="30" rx="3.5"/></g><g class="dev"><rect x="166" y="45" width="16" height="30" rx="3.5"/></g></svg>
         <h3>Internet</h3>
-        <p>For people in different places. The host first adds the address of a relay server.</p>
+        <p>For people in different places. Pick it and share the code, there is nothing to set up.</p>
         <dl><dt>Reach</dt><dd>Anywhere with data</dd><dt>Internet</dt><dd>Needed</dd></dl>
       </article>
     </div>
@@ -137,13 +137,13 @@
 <section class="questions" id="questions">
   <div class="wrap narrow">
     <h2>Questions</h2>
-    <details><summary>Does it work on iPhone?</summary><p>No. EventTalk is only for Android 10 and newer.</p></details>
+    <details><summary>Does it work on iPhone?</summary><p>Yes, for joining. Point the iPhone camera at the host's QR code, or open the invitation link, and join in Safari. There is nothing to install. The iPhone needs internet, has to keep the page open with the screen on, and talks with the on-screen button. The host needs an Android phone and has to allow internet for the event.</p></details>
     <details><summary>Can other people listen in?</summary><p>Voice is encrypted with a key made from the event code, so only people with the code can hear it. The host can approve each person, remove someone, or change the code during the event.</p></details>
     <details><summary>Are conversations recorded?</summary><p>Yes, on the phones in the event, for seven days. They are not uploaded to a server. Each person can turn recording off on their own phone. Tell your team before you start.</p></details>
-    <details><summary>How do I use it over the internet?</summary><p>The host needs the address of an EventTalk relay, a small server that passes the encrypted voice between phones. Enter it under <b>Create Event</b>, then <b>Internet</b>. Everyone who scans the QR code gets the address automatically. Hotspot and Venue Wi-Fi need none of this.</p></details>
-    <details><summary>Does everyone need the app?</summary><p>Yes, and everyone needs the same version. Send them the link to this page.</p></details>
+    <details><summary>How do I use it over the internet?</summary><p>The host taps <b>Create Event</b>, then <b>Internet</b>, and shares the QR code, link or event code. Everyone joins with their own mobile data or Wi-Fi. A small relay server passes the encrypted voice between phones and can't hear it. Some college and office Wi-Fi blocks it, so use mobile data there.</p></details>
+    <details><summary>Does everyone need the app?</summary><p>Everyone on Android does, in the same version. Send them the link to this page. iPhones join in the browser.</p></details>
     <details><summary>What if the host's phone turns off?</summary><p>The event stops, because the host's phone runs it. Use a charged phone and keep it in the middle of the team.</p></details>
-    <details><summary>How do I check the file is the original?</summary><p>The SHA-256 of version 0.2.1 is:</p><code>c31c71e12664e7a61a0b7bbe25cb9e3feaf5b5df4af094bb1bbb9cd081acacc8</code></details>
+    <details><summary>How do I check the file is the original?</summary><p>The SHA-256 of version 0.2.2 is:</p><code>edd4adf03949b46659456c94dfcbb89783691c79af8c914c1929e08cda467efd</code></details>
   </div>
 </section>
 </main>
@@ -152,7 +152,7 @@
   <div class="wrap">
     <p class="big">Give the crew a channel.</p>
     <a class="download" href="https://github.com/sms32/eventtalk/releases/latest/download/EventTalk.apk" data-download>Download for Android</a>
-    <p class="facts">EventTalk 0.2.1 · <a href="https://github.com/sms32/eventtalk/releases">All versions</a></p>
+    <p class="facts">EventTalk 0.2.2 · <a href="https://github.com/sms32/eventtalk/releases">All versions</a></p>
   </div>
 </footer>
 <script src="app.js"></script>

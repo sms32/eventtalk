@@ -107,8 +107,17 @@ dt{color:var(--soft)}dd{margin:0;font-weight:600}
 .flip>:first-child{order:2}
 .shot{width:min(340px,100%);height:520px;overflow:hidden;margin-inline:auto;box-shadow:0 0 0 1px #3a4149;-webkit-mask:linear-gradient(#000 82%,transparent);mask:linear-gradient(#000 82%,transparent)}
 .shot img{width:100%;height:auto;display:block}
-.use.text{display:block;border-top:1px solid var(--line);padding-top:4rem}
-.use.text p{max-width:62ch}
+@property --turn{syntax:"<angle>";inherits:true;initial-value:0deg}
+.edge{width:min(300px,100%);aspect-ratio:9/18;margin-inline:auto;background:#000;box-shadow:0 0 0 1px #3a4149;overflow:hidden;display:grid;place-items:center;text-align:center;animation:turn 5s linear infinite}
+.edge div{position:relative;z-index:1}
+.edge strong{display:block;font-size:1.9rem;line-height:1.2}
+.edge span{color:var(--mute)}
+.edge i{position:absolute;inset:0;z-index:1;border-radius:inherit;padding:4px;background:conic-gradient(from var(--turn),#34d17a,#19e3c2,#2e9bff,#8b7bff,#19e3c2,#34d17a);-webkit-mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0)}
+.edge::before{content:"";position:absolute;inset:0;background:conic-gradient(from var(--turn),#34d17a,#19e3c2,#2e9bff,#8b7bff,#19e3c2,#34d17a);animation:swell 1.7s ease-in-out infinite alternate}
+.edge::after{content:"";position:absolute;inset:34px;border-radius:26px;background:#000;box-shadow:0 0 22px 18px #000}
+@keyframes turn{to{--turn:360deg}}
+@keyframes swell{0%{opacity:.4}35%{opacity:.85}60%{opacity:.5}100%{opacity:1}}
+@media (prefers-reduced-motion:reduce){.edge,.edge::before{animation:none}}
 
 /* ---- install */
 .install{padding-block:6rem}

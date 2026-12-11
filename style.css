@@ -41,7 +41,18 @@ section{scroll-margin-top:1rem}
 .download:hover{background:#143322}
 .download:active{transform:scale(.97)}
 .facts{margin-top:1rem;font-size:1rem}
-.notandroid{margin-top:1rem;padding:.8rem 1rem;border:2px solid var(--ink);border-radius:12px;max-width:38ch;font-weight:600;font-size:1rem}
+.facts{max-width:44ch}
+footer .facts{max-width:none}
+.get{display:flex;flex-wrap:wrap;gap:.9rem}
+footer .get{justify-content:center}
+.iphone{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 3px var(--ink)}
+.iphone:hover{background:#e6f7ec}
+/* Opened on an iPhone: joining comes first, the Android file is no use there. */
+.on-iphone .iphone{background:var(--ink);color:#fff;box-shadow:none}
+.on-iphone .get .android{display:none}
+.on-iphone main{display:flex;flex-direction:column}
+.on-iphone .iphones{order:1}
+.on-iphone .connect{order:2}.on-iphone .uses{order:3}.on-iphone .install{order:4}.on-iphone .questions{order:5;padding-top:4.5rem}
 
 .stage{position:relative;display:grid;place-items:center}
 .phone{position:relative;background:var(--night);color:var(--pale);border-radius:40px;box-shadow:0 0 0 8px #000,0 34px 60px -24px #04391c99}
@@ -114,6 +125,12 @@ aside{background:var(--signal);border-radius:28px;padding:1.6rem;text-align:cent
 aside p{font-size:1rem}
 aside .download{width:100%;margin-top:1.2rem;font-size:1.45rem;padding-inline:1rem}
 
+/* ---- iphone */
+.iphones{background:var(--signal);padding-block:5rem;margin-bottom:6rem}
+.on-iphone .iphones{background:var(--paper);margin:0}
+.cols3{display:grid;grid-template-columns:repeat(3,1fr);gap:2.5rem;margin-block:2.5rem}
+.cols3 p{margin-top:.5rem}
+
 /* ---- questions */
 .questions{padding-block:0 6rem}
 .questions h2{margin-bottom:2rem}
@@ -131,7 +148,10 @@ footer{background:var(--signal);padding-block:5rem 3rem;text-align:center}
 
 @media (max-width:900px){
   .hero{grid-template-columns:1fr;gap:3.5rem;padding-block:1.25rem 4rem}
-  .top nav a:not([href="#install"]){display:none}
+  .top nav a:not([href="#install"],[href="#iphone"]){display:none}
+  .top nav{gap:1.1rem}
+  .cols3{grid-template-columns:1fr;gap:1.6rem}
+  .iphones{padding-block:4.5rem;margin-bottom:4.5rem}
   .modes{grid-template-columns:1fr}
   .modes article,.modes article:first-child{padding:1.75rem 0;border:0;border-bottom:1px solid var(--rule)}
   .modes p{min-height:0}

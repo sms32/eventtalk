@@ -61,4 +61,7 @@ soundButton.addEventListener('click', () => {
   soundButton.setAttribute('aria-pressed', sound);
 });
 
-if (/iPhone|iPad|iPod/.test(navigator.userAgent)) document.querySelector('.notandroid').hidden = false;
+// iPads say they are a Mac, but a Mac has no touch screen.
+if (/iPhone|iPad|iPod/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1)) {
+  document.body.classList.add('on-iphone');
+}

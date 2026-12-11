@@ -8,13 +8,13 @@
 <meta name="theme-color" content="#34D17A">
 <meta property="og:type" content="website">
 <meta property="og:title" content="EventTalk: walkie-talkie app for event teams">
-<meta property="og:description" content="Hold a button, and the whole crew hears you. Works with no internet. Free for Android.">
+<meta property="og:description" content="Hold a button, and the whole crew hears you. Works with no internet on Android. iPhones join in Safari. Free.">
 <meta property="og:url" content="https://sms32.github.io/eventtalk/">
 <meta property="og:image" content="https://sms32.github.io/eventtalk/img/share.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="img/icon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/barlow-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?99a2dccb">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -27,7 +27,8 @@
     </a>
     <nav aria-label="Page sections">
       <a href="#connect">How it connects</a>
-      <a href="#install">Install</a>
+      <a href="#install">Android</a>
+      <a href="#iphone">iPhone</a>
       <a href="#questions">Questions</a>
     </nav>
   </div>
@@ -39,12 +40,17 @@
     <div class="pitch">
       <h1>Hold to talk. The whole crew hears&nbsp;you.</h1>
       <p class="lead">EventTalk turns your team's phones into walkie-talkies. One Android phone makes the network, so it works where there is no signal and no internet. iPhones can join online.</p>
-      <a class="download" href="https://github.com/sms32/eventtalk/releases/latest/download/EventTalk.apk" data-download>
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 20h16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        Download for Android
-      </a>
-      <p class="facts">Free. Version 0.2.2, 68 MB, Android 10 or newer. <a href="j/">On an iPhone? Join in Safari</a></p>
-      <p class="notandroid" hidden>The app is for Android. On an iPhone, <a href="j/">join an event in Safari</a>; there is nothing to install.</p>
+      <div class="get">
+        <a class="download android" href="https://github.com/sms32/eventtalk/releases/latest/download/EventTalk.apk" data-download>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 20h16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Download for Android
+        </a>
+        <a class="download iphone" href="j/">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="2.8" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M10.5 18h3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          Join on iPhone
+        </a>
+      </div>
+      <p class="facts">Free. <b>Android:</b> version 0.2.2, 68 MB, Android 10 or newer. <b>iPhone:</b> opens in Safari, nothing to install.</p>
     </div>
 
     <div class="stage">
@@ -116,7 +122,7 @@
 
 <section class="install" id="install">
   <div class="wrap">
-    <h2>Install it in four steps</h2>
+    <h2>Android: install it in four steps</h2>
     <div class="cols">
       <ol>
         <li><h3>Download the app</h3><p>Tap the button on your Android phone. Your browser may say this type of file can be harmful. Choose <b>Download anyway</b> if you trust whoever sent you here.</p></li>
@@ -131,6 +137,19 @@
         <a class="download dark" href="https://github.com/sms32/eventtalk/releases/latest/download/EventTalk.apk" data-download>Download for Android</a>
       </aside>
     </div>
+  </div>
+</section>
+
+<section class="iphones" id="iphone">
+  <div class="wrap">
+    <h2>iPhone: nothing to install</h2>
+    <div class="cols3">
+      <div><h3>Scan the host's code</h3><p>Point the iPhone camera at the QR code on the host's phone, or open the link they sent you.</p></div>
+      <div><h3>Join in Safari</h3><p>Enter your name, tap <b>Join</b> and allow the microphone.</p></div>
+      <div><h3>Hold to talk</h3><p>Keep the page open and the screen on. You hear everyone, and they hear you.</p></div>
+    </div>
+    <a class="download iphone" href="j/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="2.8" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M10.5 18h3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Join on iPhone</a>
+    <p class="facts">The iPhone needs internet, and the event needs an Android phone as host with internet allowed.</p>
   </div>
 </section>
 
@@ -151,10 +170,10 @@
 <footer>
   <div class="wrap">
     <p class="big">Give the crew a channel.</p>
-    <a class="download" href="https://github.com/sms32/eventtalk/releases/latest/download/EventTalk.apk" data-download>Download for Android</a>
+    <div class="get"><a class="download android" href="https://github.com/sms32/eventtalk/releases/latest/download/EventTalk.apk" data-download>Download for Android</a><a class="download iphone" href="j/">Join on iPhone</a></div>
     <p class="facts">EventTalk 0.2.2 · <a href="https://github.com/sms32/eventtalk/releases">All versions</a></p>
   </div>
 </footer>
-<script src="app.js"></script>
+<script src="app.js?4acc91ca"></script>
 </body>
 </html>

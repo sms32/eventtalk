@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EventTalk: walkie-talkie app for event teams</title>
+<meta name="description" content="Turn your crew's Android phones into walkie-talkies. Works over a phone hotspot with no internet. Free, no accounts.">
+<meta name="theme-color" content="#34D17A">
+<meta property="og:type" content="website">
+<meta property="og:title" content="EventTalk: walkie-talkie app for event teams">
+<meta property="og:description" content="Hold a button, and the whole crew hears you. Works with no internet. Free for Android.">
+<meta property="og:url" content="https://sms32.github.io/eventtalk/">
+<meta property="og:image" content="https://sms32.github.io/eventtalk/img/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/barlow-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="head">
+  <div class="top wrap">
+    <a class="brand" href="#" aria-label="EventTalk, top of page">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21" fill="none" stroke="currentColor" stroke-width="4"/><rect x="18" y="11" width="12" height="18" rx="5" fill="currentColor"/><path d="M14 25a10 10 0 0 0 20 0M24 35v3" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+      EventTalk
+    </a>
+    <nav aria-label="Page sections">
+      <a href="#connect">How it connects</a>
+      <a href="#install">Install</a>
+      <a href="#questions">Questions</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="field">
+  <div class="hero wrap">
+    <div class="pitch">
+      <h1>Hold to talk. The whole crew hears&nbsp;you.</h1>
+      <p class="lead">EventTalk turns your team's Android phones into walkie-talkies. One phone makes the network, so it works where there is no signal and no internet.</p>
+      <a class="download" href="https://github.com/sms32/eventtalk/releases/latest/download/EventTalk.apk" data-download>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 20h16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Download for Android
+      </a>
+      <p class="facts">Free. Version 0.2.1, 68 MB, Android 10 or newer.</p>
+      <p class="notandroid" hidden>EventTalk only runs on Android. Open this page on an Android phone to install it.</p>
+    </div>
+
+    <div class="stage">
+      <i class="wave"></i><i class="wave"></i><i class="wave"></i>
+      <div class="phone demo" data-state="ready">
+        <div class="bar"><div><b>Youth Meet</b><span>Connected locally</span></div><button class="sound" type="button" aria-pressed="true">Sound on</button></div>
+        <div class="status" role="status"><small>LINE FREE</small><strong>Ready to talk</strong></div>
+        <button class="ptt" type="button" aria-label="Push to talk demo. Press and hold.">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8.5" y="2" width="7" height="12" rx="3.5" fill="currentColor"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <span>HOLD TO TALK</span>
+        </button>
+        <p class="hint">Try it: press and hold. This demo plays radio static and records nothing.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="connect" id="connect">
+  <div class="wrap">
+    <h2>Three ways to connect</h2>
+    <p class="intro">The host picks one when creating the event. Everyone else scans a QR code to join.</p>
+    <div class="modes">
+      <article>
+        <svg viewBox="0 0 200 90" aria-hidden="true"><circle class="reach" cx="100" cy="45" r="42"/><g class="dev host"><rect x="93" y="32" width="14" height="26" rx="3"/></g><g class="dev"><rect x="64" y="24" width="10" height="19" rx="2.5"/><rect x="126" y="20" width="10" height="19" rx="2.5"/><rect x="120" y="54" width="10" height="19" rx="2.5"/><rect x="72" y="56" width="10" height="19" rx="2.5"/></g></svg>
+        <h3>Hotspot</h3>
+        <p>The host's phone makes its own Wi-Fi. Nothing else is needed.</p>
+        <dl><dt>Reach</dt><dd>About 50 m</dd><dt>Internet</dt><dd>Not needed</dd></dl>
+      </article>
+      <article>
+        <svg viewBox="0 0 200 90" aria-hidden="true"><path class="link" d="M100 45 30 25M100 45 30 66M100 45 170 25M100 45 170 66"/><rect class="router" x="78" y="38" width="44" height="15" rx="4"/><path class="link" d="M88 38V22M112 38V22"/><g class="dev"><rect x="24" y="14" width="12" height="22" rx="2.5"/><rect x="24" y="55" width="12" height="22" rx="2.5"/><rect x="164" y="14" width="12" height="22" rx="2.5"/></g><g class="dev host"><rect x="164" y="55" width="12" height="22" rx="2.5"/></g></svg>
+        <h3>Venue Wi-Fi</h3>
+        <p>Everyone joins the Wi-Fi that is already in the building.</p>
+        <dl><dt>Reach</dt><dd>As far as the Wi-Fi goes</dd><dt>Internet</dt><dd>Not needed</dd></dl>
+      </article>
+      <article>
+        <svg viewBox="0 0 200 90" aria-hidden="true"><path class="link dash" d="M26 45C60 2 140 2 174 45"/><circle class="router" cx="100" cy="13" r="8"/><g class="dev host"><rect x="18" y="45" width="16" height="30" rx="3.5"/></g><g class="dev"><rect x="166" y="45" width="16" height="30" rx="3.5"/></g></svg>
+        <h3>Internet</h3>
+        <p>For people in different places. The host first adds the address of a relay server.</p>
+        <dl><dt>Reach</dt><dd>Anywhere with data</dd><dt>Internet</dt><dd>Needed</dd></dl>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="uses">
+  <div class="wrap">
+    <div class="use">
+      <div>
+        <h2>Missed it? Read it.</h2>
+        <p>Every talk is kept for seven days with its recording. On most phones with Android 13 or newer it is written out as text too.</p>
+        <p>When your screen is off, a notification shows who spoke and what they said. Tap it to open the full history.</p>
+      </div>
+      <div class="phone shot"><img src="img/history.webp" width="640" height="1387" loading="lazy" alt="Talk history screen: a list of who spoke, with the text of each message and a play button"></div>
+    </div>
+    <div class="use flip">
+      <div>
+        <h2>Loud enough for a loud room</h2>
+        <p>Push the incoming voice up to 200%. EventTalk uses the phone's full speaker volume while someone talks, then puts it back.</p>
+        <p>Radio static tells you someone is about to speak. Earphones always keep the volume you set.</p>
+      </div>
+      <div class="phone shot"><img src="img/volume.webp" width="640" height="1387" loading="lazy" alt="Audio screen: incoming voice slider at 200 percent, with switches for clearer voice and walkie-talkie static"></div>
+    </div>
+    <div class="use text">
+      <h2>Keep it in your pocket</h2>
+      <p>Hold Volume Up for a second and talk, even in another app or with the screen off. If your phone blocks the button while it sleeps, Pocket mode turns the screen black and keeps the button working.</p>
+    </div>
+  </div>
+</section>
+
+<section class="install" id="install">
+  <div class="wrap">
+    <h2>Install it in four steps</h2>
+    <div class="cols">
+      <ol>
+        <li><h3>Download the app</h3><p>Tap the button on your Android phone. Your browser may say this type of file can be harmful. Choose <b>Download anyway</b> if you trust whoever sent you here.</p></li>
+        <li><h3>Open the file</h3><p>Tap the finished download. If Android asks, allow installs from your browser, then go back and tap <b>Install</b>.</p></li>
+        <li><h3>Check the warning</h3><p>EventTalk isn't on Google Play, so Play Protect may say it doesn't know the developer. The choice to continue is under <b>More details</b>.</p></li>
+        <li><h3>Create or join an event</h3><p>Allow the microphone and notifications. One person taps <b>Create Event</b>, and everyone else scans their QR code.</p></li>
+      </ol>
+      <aside>
+        <div class="qr"><svg role="img" aria-label="QR code that opens this page" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 29 29" shape-rendering="crispEdges"><path fill="#ffffff" d="M0 0h29v29H0z"/><path stroke="#06120B" d="M0 0.5h7m1 0h3m2 0h3m1 0h4m1 0h7M0 1.5h1m5 0h1m1 0h1m3 0h2m2 0h1m1 0h1m3 0h1m5 0h1M0 2.5h1m1 0h3m1 0h1m3 0h1m1 0h1m3 0h1m1 0h2m2 0h1m1 0h3m1 0h1M0 3.5h1m1 0h3m1 0h1m1 0h1m5 0h2m1 0h3m2 0h1m1 0h3m1 0h1M0 4.5h1m1 0h3m1 0h1m3 0h1m3 0h1m1 0h1m2 0h1m2 0h1m1 0h3m1 0h1M0 5.5h1m5 0h1m4 0h3m1 0h5m2 0h1m5 0h1M0 6.5h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7M8 7.5h1m1 0h1m4 0h5M0 8.5h1m1 0h2m1 0h3m3 0h3m1 0h4m3 0h1m2 0h1m1 0h2M1 9.5h1m1 0h2m2 0h4m1 0h4m2 0h2m2 0h1m1 0h1m3 0h1M0 10.5h2m3 0h4m2 0h1m1 0h1m2 0h3m1 0h1m3 0h1m1 0h2M0 11.5h4m6 0h1m4 0h1m2 0h1m9 0h1M0 12.5h4m2 0h1m1 0h1m5 0h1m2 0h1m3 0h1m1 0h1m1 0h2M2 13.5h1m2 0h1m1 0h2m3 0h1m1 0h2m1 0h3m2 0h2m2 0h3M0 14.5h1m2 0h1m2 0h6m1 0h1m3 0h5m1 0h2m1 0h3M3 15.5h2m3 0h1m1 0h3m1 0h1m3 0h1m1 0h3m1 0h1m2 0h1M2 16.5h1m1 0h4m1 0h2m1 0h1m1 0h2m2 0h1m2 0h1m2 0h2m1 0h1M1 17.5h1m2 0h1m2 0h6m1 0h2m4 0h1m2 0h1m1 0h3M0 18.5h1m1 0h1m2 0h2m1 0h1m1 0h1m2 0h3m7 0h2m1 0h1M2 19.5h1m4 0h2m4 0h2m1 0h3m1 0h3m1 0h1m1 0h1M1 20.5h2m1 0h1m1 0h5m1 0h7m1 0h7M8 21.5h2m2 0h1m3 0h3m1 0h1m3 0h5M0 22.5h7m1 0h1m1 0h1m3 0h1m1 0h1m1 0h3m1 0h1m1 0h2m1 0h1M0 23.5h1m5 0h1m1 0h2m1 0h1m1 0h2m1 0h1m3 0h1m3 0h2M0 24.5h1m1 0h3m1 0h1m2 0h4m2 0h1m1 0h1m2 0h5m1 0h2M0 25.5h1m1 0h3m1 0h1m1 0h2m1 0h1m1 0h1m1 0h4m1 0h2m1 0h3m2 0h1M0 26.5h1m1 0h3m1 0h1m1 0h1m4 0h1m2 0h1m1 0h1m4 0h1m2 0h1m1 0h1M0 27.5h1m5 0h1m2 0h1m1 0h1m1 0h4m1 0h6m1 0h1m1 0h1M0 28.5h7m1 0h1m4 0h2m1 0h1m1 0h4m1 0h1m1 0h1m1 0h1"/></svg>
+</div>
+        <p><b>On a computer?</b> Scan this with your phone to open the page there.</p>
+        <a class="download dark" href="https://github.com/sms32/eventtalk/releases/latest/download/EventTalk.apk" data-download>Download for Android</a>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="questions" id="questions">
+  <div class="wrap narrow">
+    <h2>Questions</h2>
+    <details><summary>Does it work on iPhone?</summary><p>No. EventTalk is only for Android 10 and newer.</p></details>
+    <details><summary>Can other people listen in?</summary><p>Voice is encrypted with a key made from the event code, so only people with the code can hear it. The host can approve each person, remove someone, or change the code during the event.</p></details>
+    <details><summary>Are conversations recorded?</summary><p>Yes, on the phones in the event, for seven days. They are not uploaded to a server. Each person can turn recording off on their own phone. Tell your team before you start.</p></details>
+    <details><summary>How do I use it over the internet?</summary><p>The host needs the address of an EventTalk relay, a small server that passes the encrypted voice between phones. Enter it under <b>Create Event</b>, then <b>Internet</b>. Everyone who scans the QR code gets the address automatically. Hotspot and Venue Wi-Fi need none of this.</p></details>
+    <details><summary>Does everyone need the app?</summary><p>Yes, and everyone needs the same version. Send them the link to this page.</p></details>
+    <details><summary>What if the host's phone turns off?</summary><p>The event stops, because the host's phone runs it. Use a charged phone and keep it in the middle of the team.</p></details>
+    <details><summary>How do I check the file is the original?</summary><p>The SHA-256 of version 0.2.1 is:</p><code>c31c71e12664e7a61a0b7bbe25cb9e3feaf5b5df4af094bb1bbb9cd081acacc8</code></details>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="big">Give the crew a channel.</p>
+    <a class="download" href="https://github.com/sms32/eventtalk/releases/latest/download/EventTalk.apk" data-download>Download for Android</a>
+    <p class="facts">EventTalk 0.2.1 · <a href="https://github.com/sms32/eventtalk/releases">All versions</a></p>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
